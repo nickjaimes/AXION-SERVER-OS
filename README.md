@@ -2,12 +2,6 @@
 
 AXIOM: The Eternal Server OS
 
-<div align="center">https://img.shields.io/badge/AXIOM-Eternal%20Server%20OS-blueviolet
-https://img.shields.io/badge/Quantum-Ready-00b4d8
-https://img.shields.io/badge/Neuromorphic-Integrated-ff6b6b
-https://img.shields.io/badge/License-AXIOM%20Eternal%20v1.0-06d6a0
-https://img.shields.io/badge/Build-Formally%20Verified-success
-https://img.shields.io/badge/Temporal%20Scale-Century%2B-critical
 
 An operating system designed not for years, but for centuries
 
